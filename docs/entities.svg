@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="230" viewBox="0 0 800 230" role="img"><title>Football names, one token at a time</title><rect width="800" height="230" rx="16" fill="#152934"/>
 <text x="32" y="42" font-family="system-ui,sans-serif" font-size="23" fill="#f7f2e7">Football names, one token at a time</text>
-<text x="32" y="84" font-family="system-ui,sans-serif" font-size="17" fill="#a5bac3">An excerpt from the annotated training example</text>
+<text x="32" y="84" font-family="system-ui,sans-serif" font-size="17" fill="#a5bac3">An excerpt from the annotated corpus example</text>
 <text x="32" y="132" font-family="system-ui,sans-serif" font-size="21" fill="#86dfc4">Robert</text>
 <text x="32" y="165" font-family="monospace" font-size="15" fill="#86dfc4">B-SpName</text>
 <text x="128" y="132" font-family="system-ui,sans-serif" font-size="21" fill="#86dfc4">Lewandowski</text>
