@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="355" viewBox="0 0 800 355" role="img"><title>What was annotated in the source tweets?</title><rect width="800" height="355" rx="16" fill="#152934"/>
+<text x="32" y="42" font-family="system-ui,sans-serif" font-size="23" fill="#f7f2e7">What was annotated in the source tweets?</text>
+<text x="32" y="77" font-family="system-ui,sans-serif" font-size="17" fill="#a5bac3">Span counts in the original JSON export</text>
+<text x="32" y="111" font-family="system-ui,sans-serif" font-size="16" fill="#f7f2e7">Club</text>
+<rect x="150" y="96" width="492.1" height="17" rx="4" fill="#83dac5"/>
+<text x="652.1" y="111" font-family="system-ui,sans-serif" font-size="15" fill="#f7f2e7">266</text>
+<text x="32" y="142" font-family="system-ui,sans-serif" font-size="16" fill="#f7f2e7">Player</text>
+<rect x="150" y="127" width="455.1" height="17" rx="4" fill="#eab880"/>
+<text x="615.1" y="142" font-family="system-ui,sans-serif" font-size="15" fill="#f7f2e7">246</text>
+<text x="32" y="173" font-family="system-ui,sans-serif" font-size="16" fill="#f7f2e7">Coach</text>
+<rect x="150" y="158" width="144.3" height="17" rx="4" fill="#83dac5"/>
+<text x="304.3" y="173" font-family="system-ui,sans-serif" font-size="15" fill="#f7f2e7">78</text>
+<text x="32" y="204" font-family="system-ui,sans-serif" font-size="16" fill="#f7f2e7">Stadium</text>
+<rect x="150" y="189" width="62.900000000000006" height="17" rx="4" fill="#eab880"/>
+<text x="222.9" y="204" font-family="system-ui,sans-serif" font-size="15" fill="#f7f2e7">34</text>
+<text x="32" y="235" font-family="system-ui,sans-serif" font-size="16" fill="#f7f2e7">Date</text>
+<rect x="150" y="220" width="59.2" height="17" rx="4" fill="#83dac5"/>
+<text x="219.2" y="235" font-family="system-ui,sans-serif" font-size="15" fill="#f7f2e7">32</text>
+<text x="32" y="266" font-family="system-ui,sans-serif" font-size="16" fill="#f7f2e7">Location</text>
+<rect x="150" y="251" width="49.95" height="17" rx="4" fill="#eab880"/>
+<text x="209.95" y="266" font-family="system-ui,sans-serif" font-size="15" fill="#f7f2e7">27</text>
+<text x="32" y="297" font-family="system-ui,sans-serif" font-size="16" fill="#f7f2e7">Nation</text>
+<rect x="150" y="282" width="35.15" height="17" rx="4" fill="#83dac5"/>
+<text x="195.15" y="297" font-family="system-ui,sans-serif" font-size="15" fill="#f7f2e7">19</text>
+<text x="32" y="328" font-family="system-ui,sans-serif" font-size="16" fill="#f7f2e7">Time</text>
+<rect x="150" y="313" width="14.8" height="17" rx="4" fill="#eab880"/>
+<text x="174.8" y="328" font-family="system-ui,sans-serif" font-size="15" fill="#f7f2e7">8</text>
+</svg>
