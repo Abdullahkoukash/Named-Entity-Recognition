@@ -2,13 +2,15 @@
 
 “Robert Lewandowski” and “FC Barcelona” both look like names. In a match report, one is a player and the other is a club. This project fine-tunes spaCy on a custom annotated corpus to make that distinction in English-language football tweets.
 
-![Annotated example marking Robert Lewandowski as a player and FC Barcelona as a club](docs/entities.svg)
+![Annotated example marking Robert Lewandowski as a player and FC Barcelona as a club](docs/annotated-tweet.gif)
+
+[View the annotated tweet without animation](docs/annotated-tweet.png)
 
 ## The corpus
 
 The [JSON annotations](project-1-at-2023-04-30-18-27-525c20fc.json) contain **199 source posts** and eight entity types. The [CoNLL export](project-1-at-2023-04-30-09-04-525c20fc.conll) represents boundaries with BIO tags. The chart counts original annotated spans, so a multi-word name can count once here and cover several tokens during training.
 
-![Original annotation counts by type, led by clubs with 266 spans and players with 246](docs/corpus.svg)
+![Original annotation counts by type, led by clubs with 266 spans and players with 246](docs/entity-counts.png)
 
 ## What the model predicts
 
